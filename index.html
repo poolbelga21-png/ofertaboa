@@ -664,20 +664,19 @@ document.head.appendChild(s);
             notifBox.classList.add('show');
             setTimeout(() => {
                 notifBox.classList.remove('show');
-            }, 6000);
+           }, 8000);
         }
 
         setTimeout(() => {
             showNotification();
             function scheduleNext() {
-                const delay = Math.floor(Math.random() * (35000 - 15000 + 1)) + 15000;
-                setTimeout(() => {
+const delay = Math.floor(Math.random() * (120000 - 60000 + 1)) + 60000;                setTimeout(() => {
                     showNotification();
                     scheduleNext();
                 }, delay);
             }
             scheduleNext();
-        }, 3000);
+        }, 5000);
     </script>
 </body>
 </html>
